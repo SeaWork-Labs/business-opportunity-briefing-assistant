@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: 商机简报｜重点项目速览官
+display_name_en: Opportunity Briefing Officer
+short_description: 把招标公告和项目线索整理成重点简报，突出阶段、时间、关注理由及待核验风险
+description: 根据公开招标信息、采购意向或用户提供的项目清单生成简明商机简报，按透明依据展示重点项目、阶段信息和待核验事项；不把样本当全量，不宣称确定可投或中标。
+default_prompt: 使用 $business-opportunity-briefing-assistant 将招标项目整理成重点项目简报，突出需求、阶段、金额口径、关键日期、关注理由、待核验项和原文链接。
+examples_zh:
+  - 查全国近30天医院设备采购招标，先看第1页，做一份重点项目速览，列预算口径、截止时间、关注理由和待核验项。
+  - 把我给的这批项目清单整理成销售晨会简报，按项目阶段和时间紧迫度归类，保留每条原文链接，不补抓更多数据。
+  - 汇总江苏近6个月智慧交通采购意向和招标动态，输出重点项目、阶段变化和下一步核验建议，并说明样本范围。
+examples_en:
+  - Search nationwide hospital-equipment tenders from the past 30 days. Start with page one and prepare a project brief with budget definitions, deadlines, reasons for attention and open checks.
+  - Turn this project list into a sales stand-up brief. Group items by stage and timing, preserve each source link, and do not fetch more data.
+  - Summarize smart-transport procurement intentions and tender updates in Jiangsu from the past six months. Highlight projects, stage changes, next checks and sample limits.
+interface:
+  display_name: 商机简报｜重点项目速览官
+  short_description: 把招标公告和项目线索整理成重点简报，突出阶段、时间和核验事项
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $business-opportunity-briefing-assistant 生成重点项目速览，给出公开依据、阶段、风险和原文来源。
